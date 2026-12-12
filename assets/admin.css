@@ -1,0 +1,29 @@
+.optimax-wrap .optimax-lead { max-width: 760px; font-size: 14px; }
+.optimax-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 20px; max-width: 1100px; margin-top: 16px; }
+.optimax-card { background: #fff; border: 1px solid #dcdcde; border-radius: 8px; padding: 4px 20px 16px; }
+.optimax-card h2 { font-size: 16px; }
+.optimax-box { border-left: 4px solid #72aee6; background: #f6f7f7; padding: 2px 12px; margin: 10px 0; }
+.optimax-good { border-left-color: #00a32a; background: #edfaef; }
+.optimax-bad { border-left-color: #d63638; background: #fcf0f1; }
+.optimax-bar { height: 8px; background: #f0f0f1; border-radius: 4px; overflow: hidden; max-width: 420px; }
+.optimax-bar span { display: block; height: 100%; background: #2271b1; transition: width .4s ease; }
+.optimax-spinner { float: none; margin: 0 6px 0 0; vertical-align: middle; }
+.optimax-facts { border-collapse: collapse; margin: 8px 0 12px; }
+.optimax-facts th { text-align: left; font-weight: 600; padding: 4px 16px 4px 0; vertical-align: top; white-space: nowrap; }
+.optimax-facts td { padding: 4px 0; word-break: break-all; }
+.optimax-score { display: inline-block; font-weight: 700; padding: 1px 8px; border-radius: 10px; margin-right: 6px; }
+.optimax-score-good { background: #edfaef; color: #00701c; }
+.optimax-score-ok { background: #fcf9e8; color: #8a6116; }
+.optimax-score-bad { background: #fcf0f1; color: #b32d2e; }
+.optimax-disconnect { margin-top: 4px; }
+.optimax-widget-foot { margin-bottom: 0; }
+.optimax-tabs { max-width: 1100px; margin-bottom: 12px; }
+.optimax-wide { max-width: 1100px; margin-top: 16px; }
+.optimax-plan { margin-top: 12px; }
+.optimax-plan td { vertical-align: top; }
+.optimax-plan td:first-child { width: 28%; }
+.optimax-plan td:last-child { width: 18%; }
+.optimax-apply { display: inline-block; margin: 4px 0; }
+.optimax-new { display: inline-block; font-size: 11px; font-weight: 600; padding: 0 6px; border-radius: 3px; background: #f0f6fc; color: #2271b1; }
+.optimax-done { color: #008a20; font-weight: 600; }
+.optimax-plans { font-size: 13px; }
